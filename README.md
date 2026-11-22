@@ -7,9 +7,11 @@ C programming exercises (algorithms and data structures), organized by topic.
 ```
 c-exercises/
 ├── Arrays/
-│   └── Two-Dimensional/
-│       ├── min_path_sum/
-│       └── queen_attack/
+│   ├── Two-Dimensional/
+│   │   ├── min_path_sum/
+│   │   └── queen_attack/
+│   └── Searching/
+│       └── binary_search_basic/
 ├── Number-Theory/
 │   └── sum_sum_sum/
 ├── .gitignore
@@ -42,6 +44,12 @@ On Windows, run the same commands inside a WSL terminal, or prefix each one with
 |---|---------|------|-------|------|
 | 1 | Min path sum | O(m·n) | O(m·n) | [main.c](Arrays/Two-Dimensional/min_path_sum/main.c) |
 | 2 | Queens attack | O(N²) | O(N²) | [main.c](Arrays/Two-Dimensional/queen_attack/main.c) |
+
+#### Searching
+
+| # | Problem | Time | Space | Code |
+|---|---------|------|-------|------|
+| 1 | Binary search | O(n + q log n) | O(n) | [main.cpp](Arrays/Searching/binary_search_basic/main.c) |
 
 ### Number Theory
 
