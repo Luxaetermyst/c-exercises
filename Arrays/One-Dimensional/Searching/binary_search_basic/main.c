@@ -12,7 +12,7 @@ Solution:
     - Binary search on the sorted array, one search per query.
 Complexity:
     - Time: O(n + q log n).
-    - Space: O(n).
+    - Space: O(n + q).
 */
 #include <stdio.h>
 int search(int a[], int n, int query) {

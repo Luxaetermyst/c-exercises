@@ -7,11 +7,15 @@ C programming exercises (algorithms and data structures), organized by topic.
 ```
 c-exercises/
 ├── Arrays/
-│   ├── Two-Dimensional/
-│   │   ├── min_path_sum/
-│   │   └── queen_attack/
-│   └── Searching/
-│       └── binary_search_basic/
+│   ├── One-Dimensional/
+│   │   ├── Searching/
+│   │   │   ├── binary_search_basic/
+│   │   │   └── binary_search_basic_2/
+│   │   └── Two-Pointers/
+│   │       └── large_subarray/
+│   └── Two-Dimensional/
+│       ├── min_path_sum/
+│       └── queen_attack/
 ├── Number-Theory/
 │   └── sum_sum_sum/
 ├── .gitignore
@@ -33,10 +37,24 @@ chmod +x run.sh                     # only needed once
 
 On Windows, run the same commands inside a WSL terminal, or prefix each one with `wsl` when using PowerShell/CMD.
 
-
 ## Problems
 
 ### Arrays
+
+#### One-Dimensional
+
+##### Searching
+
+| # | Problem | Time | Space | Code |
+|---|---------|------|-------|------|
+| 1 | Binary search | O(n + qlog(n)) | O(n + q) | [main.c](Arrays/One-Dimensional/Searching/binary_search_basic/main.c) |
+| 2 | Binary search 2 | O(n + qlog(n)) | O(n + q) | [main.c](Arrays/One-Dimensional/Searching/binary_search_basic_2/main.c) |
+
+##### Two-Pointers
+
+| # | Problem | Time | Space | Code |
+|---|---------|------|-------|------|
+| 1 | Large subarray | O(n) | O(n) | [main.c](Arrays/One-Dimensional/Two-Pointers/large_subarray/main.c) |
 
 #### Two-Dimensional
 
@@ -44,12 +62,6 @@ On Windows, run the same commands inside a WSL terminal, or prefix each one with
 |---|---------|------|-------|------|
 | 1 | Min path sum | O(m·n) | O(m·n) | [main.c](Arrays/Two-Dimensional/min_path_sum/main.c) |
 | 2 | Queens attack | O(N²) | O(N²) | [main.c](Arrays/Two-Dimensional/queen_attack/main.c) |
-
-#### Searching
-
-| # | Problem | Time | Space | Code |
-|---|---------|------|-------|------|
-| 1 | Binary search | O(n + q log n) | O(n) | [main.cpp](Arrays/Searching/binary_search_basic/main.c) |
 
 ### Number Theory
 
