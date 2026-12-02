@@ -10,7 +10,9 @@ c-exercises/
 │   ├── One-Dimensional/
 │   │   ├── Searching/
 │   │   │   ├── binary_search_basic/
-│   │   │   └── binary_search_basic_2/
+│   │   │   ├── binary_search_basic_2/
+│   │   │   ├── count_query/
+│   │   │   └── counting_pairs/
 │   │   └── Two-Pointers/
 │   │       └── large_subarray/
 │   └── Two-Dimensional/
@@ -49,6 +51,8 @@ On Windows, run the same commands inside a WSL terminal, or prefix each one with
 |---|---------|------|-------|------|
 | 1 | Binary search | O(n + qlog(n)) | O(n + q) | [main.c](Arrays/One-Dimensional/Searching/binary_search_basic/main.c) |
 | 2 | Binary search 2 | O(n + qlog(n)) | O(n + q) | [main.c](Arrays/One-Dimensional/Searching/binary_search_basic_2/main.c) |
+| 3 | Count search | O((n + q)log(n)) | O(n + q) | [main.c](Arrays/One-Dimensional/Searching/count_query/main.c) |
+| 4 | Counting pairs | O(nlog(n)) | O(n) | [main.c](Arrays/One-Dimensional/Searching/counting_pairs/main.c) |
 
 ##### Two-Pointers
 
