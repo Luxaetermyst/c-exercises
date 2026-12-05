@@ -11,9 +11,13 @@ c-exercises/
 │   │   ├── Searching/
 │   │   │   ├── binary_search_basic/
 │   │   │   ├── binary_search_basic_2/
+│   │   │   ├── consecutive_integers/
 │   │   │   ├── count_query/
-│   │   │   └── counting_pairs/
-│   │   └── Two-Pointers/
+│   │   │   ├── counting_pairs/
+│   │   │   ├── hamming_number/
+│   │   │   ├── the_k-th_candy/
+│   │   │   └── triangle_edges/
+│   │   └── Two-pointers/
 │   │       └── large_subarray/
 │   └── Two-Dimensional/
 │       ├── min_path_sum/
@@ -53,6 +57,10 @@ On Windows, run the same commands inside a WSL terminal, or prefix each one with
 | 2 | Binary search 2 | O(n + qlog(n)) | O(n + q) | [main.c](Arrays/One-Dimensional/Searching/binary_search_basic_2/main.c) |
 | 3 | Count search | O((n + q)log(n)) | O(n + q) | [main.c](Arrays/One-Dimensional/Searching/count_query/main.c) |
 | 4 | Counting pairs | O(nlog(n)) | O(n) | [main.c](Arrays/One-Dimensional/Searching/counting_pairs/main.c) |
+| 5 | Consecutive integers | O(nlog(n)) | O(n) | [main.c](Arrays/One-Dimensional/Searching/consecutive_integers/main.c) |
+| 6 | Hamming number | O(Klog(K) + qlog(K)) | O(K + q) | [main.c](Arrays/One-Dimensional/Searching/hamming_number/main.c) |
+| 7 | The k-th candy | O((n + q) log n) | O(n + q) | [main.c](Arrays/One-Dimensional/Searching/the_k-th_candy/main.c) |
+| 8 | Triangle edges | O(n^2 log n) | O(n) | [main.c](Arrays/One-Dimensional/Searching/triangle_edges/main.c) |
 
 ##### Two-Pointers
 
