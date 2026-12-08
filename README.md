@@ -8,13 +8,22 @@ C programming exercises (algorithms and data structures), organized by topic.
 c-exercises/
 ├── Arrays/
 │   ├── One-Dimensional/
+│   │   ├── Prefix-sum/
+│   │   │   ├── balance_substring/
+│   │   │   ├── divisible_by_d/
+│   │   │   ├── game_on_array/
+│   │   │   ├── maximum_subarray_sum/
+│   │   │   ├── prefix_sum/
+│   │   │   └── subarray_sum/
 │   │   ├── Searching/
 │   │   │   ├── binary_search_basic/
 │   │   │   ├── binary_search_basic_2/
 │   │   │   ├── consecutive_integers/
 │   │   │   ├── count_query/
 │   │   │   ├── counting_pairs/
+│   │   │   ├── gnimmah_distance/
 │   │   │   ├── hamming_number/
+│   │   │   ├── subarray/
 │   │   │   ├── the_k-th_candy/
 │   │   │   └── triangle_edges/
 │   │   └── Two-pointers/
@@ -49,6 +58,17 @@ On Windows, run the same commands inside a WSL terminal, or prefix each one with
 
 #### One-Dimensional
 
+##### Prefix-sum
+
+| # | Problem | Time | Space | Code |
+|---|---------|------|-------|------|
+| 1 | Balance substring | O(n) | O(n) | [main.c](Arrays/One-Dimensional/Prefix-sum/balance_substring/main.c) |
+| 2 | Divisible by d | O(n + d) | O(n + d) | [main.c](Arrays/One-Dimensional/Prefix-sum/divisible_by_d/main.c) |
+| 3 | Game on array | O(n) | O(n) | [main.c](Arrays/One-Dimensional/Prefix-sum/game_on_array/main.c) |
+| 4 | Maximum subarray sum | O(n) | O(1) | [main.c](Arrays/One-Dimensional/Prefix-sum/maximum_subarray_sum/main.c) |
+| 5 | Prefix sum | O(n + q) | O(n) | [main.c](Arrays/One-Dimensional/Prefix-sum/prefix_sum/main.c) |
+| 6 | Subarray sum | O(n log(n)) | O(n) | [main.c](Arrays/One-Dimensional/Prefix-sum/subarray_sum/main.c) |
+
 ##### Searching
 
 | # | Problem | Time | Space | Code |
@@ -58,9 +78,11 @@ On Windows, run the same commands inside a WSL terminal, or prefix each one with
 | 3 | Count search | O((n + q)log(n)) | O(n + q) | [main.c](Arrays/One-Dimensional/Searching/count_query/main.c) |
 | 4 | Counting pairs | O(nlog(n)) | O(n) | [main.c](Arrays/One-Dimensional/Searching/counting_pairs/main.c) |
 | 5 | Consecutive integers | O(nlog(n)) | O(n) | [main.c](Arrays/One-Dimensional/Searching/consecutive_integers/main.c) |
-| 6 | Hamming number | O(Klog(K) + qlog(K)) | O(K + q) | [main.c](Arrays/One-Dimensional/Searching/hamming_number/main.c) |
-| 7 | The k-th candy | O((n + q) log n) | O(n + q) | [main.c](Arrays/One-Dimensional/Searching/the_k-th_candy/main.c) |
-| 8 | Triangle edges | O(n^2 log n) | O(n) | [main.c](Arrays/One-Dimensional/Searching/triangle_edges/main.c) |
+| 6 | Gnimmah distance | O((n + m) log(n)) | O(n) | [main.c](Arrays/One-Dimensional/Searching/gnimmah_distance/main.c) |
+| 7 | Hamming number | O(Klog(K) + qlog(K)) | O(K + q) | [main.c](Arrays/One-Dimensional/Searching/hamming_number/main.c) |
+| 8 | Subarray | O(n log(n)) | O(n) | [main.c](Arrays/One-Dimensional/Searching/subarray/main.c) |
+| 9 | The k-th candy | O((n + q) log(n)) | O(n + q) | [main.c](Arrays/One-Dimensional/Searching/the_k-th_candy/main.c) |
+| 10 | Triangle edges | O(n^2 log(n)) | O(n) | [main.c](Arrays/One-Dimensional/Searching/triangle_edges/main.c) |
 
 ##### Two-Pointers
 
