@@ -9,11 +9,16 @@ c-exercises/
 ├── Arrays/
 │   ├── One-Dimensional/
 │   │   ├── Prefix-sum/
+│   │   │   ├── average/
 │   │   │   ├── balance_substring/
+│   │   │   ├── binary_inversion/
 │   │   │   ├── divisible_by_d/
 │   │   │   ├── game_on_array/
 │   │   │   ├── maximum_subarray_sum/
+│   │   │   ├── maximum_sum_subarray_2/
 │   │   │   ├── prefix_sum/
+│   │   │   ├── ratio_substrings/
+│   │   │   ├── stair_query/
 │   │   │   └── subarray_sum/
 │   │   ├── Searching/
 │   │   │   ├── binary_search_basic/
@@ -29,6 +34,8 @@ c-exercises/
 │   │   └── Two-pointers/
 │   │       └── large_subarray/
 │   └── Two-Dimensional/
+│       ├── 2D_prefix_sum/
+│       ├── maximum_submatrix_sum/
 │       ├── min_path_sum/
 │       └── queen_attack/
 ├── Number-Theory/
@@ -62,12 +69,17 @@ On Windows, run the same commands inside a WSL terminal, or prefix each one with
 
 | # | Problem | Time | Space | Code |
 |---|---------|------|-------|------|
-| 1 | Balance substring | O(n) | O(n) | [main.c](Arrays/One-Dimensional/Prefix-sum/balance_substring/main.c) |
-| 2 | Divisible by d | O(n + d) | O(n + d) | [main.c](Arrays/One-Dimensional/Prefix-sum/divisible_by_d/main.c) |
-| 3 | Game on array | O(n) | O(n) | [main.c](Arrays/One-Dimensional/Prefix-sum/game_on_array/main.c) |
-| 4 | Maximum subarray sum | O(n) | O(1) | [main.c](Arrays/One-Dimensional/Prefix-sum/maximum_subarray_sum/main.c) |
-| 5 | Prefix sum | O(n + q) | O(n) | [main.c](Arrays/One-Dimensional/Prefix-sum/prefix_sum/main.c) |
-| 6 | Subarray sum | O(n log(n)) | O(n) | [main.c](Arrays/One-Dimensional/Prefix-sum/subarray_sum/main.c) |
+| 1 | Average | O(nlog(n)) | O(n) | [main.c](Arrays/One-Dimensional/Prefix-sum/average/main.c) |
+| 2 | Balance substring | O(n) | O(n) | [main.c](Arrays/One-Dimensional/Prefix-sum/balance_substring/main.c) |
+| 3 | Binary inversion | O(n + q) | O(n + q) | [main.c](Arrays/One-Dimensional/Prefix-sum/binary_inversion/main.c) |
+| 4 | Divisible by d | O(n + d) | O(n + d) | [main.c](Arrays/One-Dimensional/Prefix-sum/divisible_by_d/main.c) |
+| 5 | Game on array | O(n) | O(n) | [main.c](Arrays/One-Dimensional/Prefix-sum/game_on_array/main.c) |
+| 6 | Maximum subarray sum | O(n) | O(1) | [main.c](Arrays/One-Dimensional/Prefix-sum/maximum_subarray_sum/main.c) |
+| 7 | Maximum sum subarray 2 | O(n) | O(n) | [main.c](Arrays/One-Dimensional/Prefix-sum/maximum_sum_subarray_2/main.c) |
+| 8 | Prefix sum | O(n + q) | O(n) | [main.c](Arrays/One-Dimensional/Prefix-sum/prefix_sum/main.c) |
+| 9 | Ratio substrings | O(nlog(n)) | O(n) | [main.c](Arrays/One-Dimensional/Prefix-sum/ratio_substrings/main.c) |
+| 10 | Stair query | O(n + q) | O(n + q) | [main.c](Arrays/One-Dimensional/Prefix-sum/stair_query/main.c) |
+| 11 | Subarray sum | O(n log(n)) | O(n) | [main.c](Arrays/One-Dimensional/Prefix-sum/subarray_sum/main.c) |
 
 ##### Searching
 
@@ -94,8 +106,10 @@ On Windows, run the same commands inside a WSL terminal, or prefix each one with
 
 | # | Problem | Time | Space | Code |
 |---|---------|------|-------|------|
-| 1 | Min path sum | O(m·n) | O(m·n) | [main.c](Arrays/Two-Dimensional/min_path_sum/main.c) |
-| 2 | Queens attack | O(N²) | O(N²) | [main.c](Arrays/Two-Dimensional/queen_attack/main.c) |
+| 1 | 2D prefix sum | O(nm + q) | O(nm + q) | [main.c](Arrays/Two-Dimensional/2D_prefix_sum/main.c) |
+| 2 | Maximum submatrix sum | O(n^2 * m) | O(nm) | [main.c](Arrays/Two-Dimensional/maximum_submatrix_sum/main.c) |
+| 3 | Min path sum | O(m·n) | O(m·n) | [main.c](Arrays/Two-Dimensional/min_path_sum/main.c) |
+| 4 | Queens attack | O(N²) | O(N²) | [main.c](Arrays/Two-Dimensional/queen_attack/main.c) |
 
 ### Number Theory
 
