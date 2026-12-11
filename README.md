@@ -16,6 +16,7 @@ c-exercises/
 │   │   │   ├── game_on_array/
 │   │   │   ├── maximum_subarray_sum/
 │   │   │   ├── maximum_sum_subarray_2/
+│   │   │   ├── maximum_sum_subarray_3/
 │   │   │   ├── prefix_sum/
 │   │   │   ├── ratio_substrings/
 │   │   │   ├── stair_query/
@@ -76,10 +77,11 @@ On Windows, run the same commands inside a WSL terminal, or prefix each one with
 | 5 | Game on array | O(n) | O(n) | [main.c](Arrays/One-Dimensional/Prefix-sum/game_on_array/main.c) |
 | 6 | Maximum subarray sum | O(n) | O(1) | [main.c](Arrays/One-Dimensional/Prefix-sum/maximum_subarray_sum/main.c) |
 | 7 | Maximum sum subarray 2 | O(n) | O(n) | [main.c](Arrays/One-Dimensional/Prefix-sum/maximum_sum_subarray_2/main.c) |
-| 8 | Prefix sum | O(n + q) | O(n) | [main.c](Arrays/One-Dimensional/Prefix-sum/prefix_sum/main.c) |
-| 9 | Ratio substrings | O(nlog(n)) | O(n) | [main.c](Arrays/One-Dimensional/Prefix-sum/ratio_substrings/main.c) |
-| 10 | Stair query | O(n + q) | O(n + q) | [main.c](Arrays/One-Dimensional/Prefix-sum/stair_query/main.c) |
-| 11 | Subarray sum | O(n log(n)) | O(n) | [main.c](Arrays/One-Dimensional/Prefix-sum/subarray_sum/main.c) |
+| 8 | Maximum sum subarray 3 | O(n) | O(1) | [main.c](Arrays/One-Dimensional/Prefix-sum/maximum_sum_subarray_3/main.c) |
+| 9 | Prefix sum | O(n + q) | O(n) | [main.c](Arrays/One-Dimensional/Prefix-sum/prefix_sum/main.c) |
+| 10 | Ratio substrings | O(nlog(n)) | O(n) | [main.c](Arrays/One-Dimensional/Prefix-sum/ratio_substrings/main.c) |
+| 11 | Stair query | O(n + q) | O(n + q) | [main.c](Arrays/One-Dimensional/Prefix-sum/stair_query/main.c) |
+| 12 | Subarray sum | O(n log(n)) | O(n) | [main.c](Arrays/One-Dimensional/Prefix-sum/subarray_sum/main.c) |
 
 ##### Searching
 
